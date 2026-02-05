@@ -1,0 +1,99 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chat App</title>
+  </head>
+  <body class="chatApp">
+    <main>
+      <section class="sidebar">
+        <h1>Kontakt</h1>
+        <div class="user">
+          <div class="profile">
+            <img id="sideProfileImg" src="image.png" alt="profile" />
+          </div>
+          <h2>Sam</h2>
+        </div>
+        <div class="user">
+          <div class="profile">
+            <img id="sideProfileImg" src="image.png" alt="profile" />
+          </div>
+          <h2>Budu</h2>
+        </div>
+        <div class="user">
+          <div class="profile">
+            <img id="sideProfileImg" src="image.png" alt="profile" />
+          </div>
+          <h2>Plankton</h2>
+        </div>
+        <div class="user">
+          <div class="profile">
+            <img id="sideProfileImg" src="image.png" alt="profile" />
+          </div>
+          <h2>Edmond</h2>
+        </div>
+        <div class="user">
+          <div class="profile">
+            <img id="sideProfileImg" src="image.png" alt="profile" />
+          </div>
+          <h2>Ibrahim</h2>
+        </div>
+        <div class="user">
+          <div class="profile">
+            <img id="sideProfileImg" src="image.png" alt="profile" />
+          </div>
+          <h2>Mariam</h2>
+        </div>
+        <header class="header">
+          <button class="backBtn">Neu laden</button>
+          <button type="button" id="personSwitch">Personen wechseln</button>
+          <div class="rightActions">
+            <button type="button" class="redActionBtn" id="deleteChat">
+              Chats löschen
+            </button>
+            <button type="button" class="redActionBtn" id="reportChat">
+              Melden
+            </button>
+          </div>
+        </header>
+      </section>
+
+      <section class="mainContent">
+        <div class="user">
+          <div class="profile">
+            <img
+              id="profileImg"
+              src="https://scyflix.github.io/social-links-profile-main/myProfile.png"
+              alt="profile"
+            />
+          </div>
+          <h2 id="userName">Abdulroqib</h2>
+        </div>
+        <h1>Nachrichten</h1>
+
+        <div class="messages"></div>
+
+        <div class="sendMessageSection" id="p2">
+          <input
+            type="text"
+            id="p2MessageText"
+            placeholder="Write a message as p2"
+          />
+          <button type="button" id="p2SendMessage">send</button>
+        </div>
+
+        <div class="sendMessageSection" id="p1">
+          <input
+            type="text"
+            id="p1MessageText"
+            placeholder="Write a message as p1"
+          />
+          <button type="button" id="p1SendMessage">send</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

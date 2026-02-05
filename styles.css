@@ -1,0 +1,213 @@
+ /*Chat app css*/
+    body {
+        margin: 0;
+        padding: 0;
+        color: white;
+        background-repeat: no-repeat;
+        background-size: contain;
+        font-family: Arial, Helvetica, sans-serif;
+        background: #2c2c2c;
+
+}
+main {
+    display: grid;
+    grid-template-columns: minmax(200px, 300px) 1fr;
+}
+@media (max-width: 800px)  {
+    main {
+        grid-template-columns: minmax(80px, 80px) 1fr;
+    }
+    .sidebar {
+        width: 60px;
+        max-width: 400px;
+        overflow: hidden;
+        transition: width 0.5s ease;
+        z-index: 9999;
+    }
+    .sidebar:hover {
+        width: 80vw;
+    }
+        .sidebar:hover h2 {
+            display: block;
+        }
+        .sidebar:hover header{
+            display: flex;
+        }
+    .sidebar h2, .sidebar header {
+        display: none;
+    }
+    .sidebar .user {
+        border-radius: 50%;
+        padding: 0;
+    }
+    .sendMessageSection {
+        flex-direction: column;
+    }
+}
+.sidebar {
+    background-color: #000000;
+    height: 100dvh;
+    padding: 10px 12px 10px;
+    position: sticky;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+}
+.sidebar .user {
+    border-radius: 10px;
+cursor: pointer;
+transition: opacity 0.3s ease;
+}
+.sidebar .user:hover {
+    opacity: 0.9;
+}
+h1 {
+text-align: center;
+}
+
+.mainContent {
+   display: flex;
+   flex-direction: column;
+}
+.header {
+    background: #522546;
+margin-top: auto;
+z-index: 1;
+max-width: 100%;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+padding: 12px 20px;
+border-radius: 8px;
+}
+.redActionBtn {
+    background: #f7374f;
+    color: white;
+}
+.rightActions {
+    flex-direction: column;
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+button {
+        width: 100%;
+
+    padding: 8px 10px;
+    border-radius: 8px;
+    outline: none;
+    border: none;
+    font-weight: 600;
+    font-size: 1.05rem;
+    transition: all 0.5s ease;
+    cursor: pointer;
+    background-color: #d1d1d1;
+}
+button:hover {
+    opacity: 0.8;
+}
+.messages {
+    display: flex;
+    flex-direction: column;
+margin-bottom: 50px;
+height: 100%;
+}
+
+.sendMessageSection {
+    background: #393e46;
+    position: sticky;
+    bottom: 0;
+    margin-top: auto;
+    display: grid;
+    width: 99%;
+    grid-template-columns: minmax(200px, 1fr)  minmax(50px, 100px);
+}
+input {
+    background-color: #000000;
+    color: white;
+    outline: none;
+    border: none;
+    transition: all 0.3s ease;
+    padding: 7px 10px;
+    margin: 5px 4px;
+    border-radius: 10px;
+}
+input:focus {
+    border:  2px solid gray;
+}
+input:hover {
+    background-color: #2c2c2c;
+}
+
+#p1SendMessage, #p2SendMessage {
+    margin: 5px 4px;
+    min-width: 20%;
+    padding: 7px 10px;
+    border-radius: 10px;
+}
+#p2 {
+    display: none;
+}
+.p1TextMessage {
+    max-width: 300px;
+    margin: 20px 10px 0;
+    border-radius: 10px 20px 20px 2px;
+    padding: 8px 8px 20px;
+    background-color: #393e46;
+    box-shadow: 0 0 15px #344560;
+}
+.p2TextMessage {
+    width: 300px;
+    align-self: flex-end;
+    margin: 20px 10px 0;
+    border-radius: 20px 10px 2px 20px;
+    padding: 8px 8px 40px;
+    background-color: #344560;
+    box-shadow: 0 0 15px #0357de;
+    
+}
+.disabled {
+    background: #ff0000;
+    cursor: none;
+    pointer-events: none;
+}
+.hide {
+    display: none;
+}
+#p2.show {
+    display: grid;
+    background-color: #003f35;
+}
+.user {
+    display: flex;
+    position: sticky;
+    top: 0;
+    align-items: center;
+    margin: 0 auto 20px;
+    gap: 20px;
+    background-color: #344560;
+    width: 100%;
+    border-radius: 8px;
+}
+.profile {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    border-radius: 50%;
+    background-color: #000000;
+}
+.profile img {
+    transition: transform 0.5s ease;
+    margin: 0;
+    width: 50px;
+    height: 50px;
+}
+img:hover {
+    transform: scale(1.1);
+}
