@@ -40,7 +40,13 @@ function p1() {
   sendMessageBtn.addEventListener("click", () => {
     const inputEl = document.getElementById("p1MessageText");
     const messageInput = inputEl.value.trim();
-    if (!messageInput) return;
+    if (!messageInput) {
+      document.querySelector(".errorPopup").classList.add("show");
+      setTimeout(() => {
+        document.querySelector(".errorPopup").classList.remove("show");
+      }, 5000);
+      return;
+    }
 
     const message = document.createElement("div");
     message.classList.add("p1TextMessage");
@@ -73,7 +79,13 @@ function p2() {
   sendMessageBtn.addEventListener("click", () => {
     const inputEl = document.getElementById("p2MessageText");
     const messageInput = inputEl.value.trim();
-    if (!messageInput) return;
+    if (!messageInput) {
+      document.querySelector(".errorPopup").classList.add("show");
+      setTimeout(() => {
+        document.querySelector(".errorPopup").classList.remove("show");
+      }, 5000);
+      return;
+    }
 
     const message = document.createElement("div");
     message.classList.add("p2TextMessage");

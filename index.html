@@ -1,11 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html>
   <head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
     <link rel="stylesheet" href="styles.css" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Chat App</title>
   </head>
   <body class="chatApp">
+    <div class="errorPopup">
+        <p>Please type a message</p>
+    </div>
     <main>
       <section class="sidebar">
         <h1>Kontakt</h1>
@@ -46,6 +50,7 @@
           <h2>Mariam</h2>
         </div>
         <header class="header">
+            <p style="text-align: center; font-weight: 600; margin: 0 auto; border-bottom: 1px solid; width: 100%;">Actions</p>
           <button class="backBtn">Neu laden</button>
           <button type="button" id="personSwitch">Personen wechseln</button>
           <div class="rightActions">

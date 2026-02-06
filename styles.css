@@ -70,7 +70,7 @@ text-align: center;
    flex-direction: column;
 }
 .header {
-    background: #522546;
+    background: #253652;
 margin-top: auto;
 z-index: 1;
 max-width: 100%;
@@ -147,10 +147,14 @@ input:hover {
     padding: 7px 10px;
     border-radius: 10px;
 }
+.p1TextMessage:hover, .p2TextMessage:hover {
+    transform: translatey(-3px);
+}
 #p2 {
     display: none;
 }
 .p1TextMessage {
+    transition: transform 0.5s ease;
     max-width: 300px;
     margin: 20px 10px 0;
     border-radius: 10px 20px 20px 2px;
@@ -159,6 +163,7 @@ input:hover {
     box-shadow: 0 0 15px #344560;
 }
 .p2TextMessage {
+        transition: transform 0.5s ease;
     width: 300px;
     align-self: flex-end;
     margin: 20px 10px 0;
@@ -210,4 +215,22 @@ input:hover {
 }
 img:hover {
     transform: scale(1.1);
+}
+
+.errorPopup {
+    background: #eceaea;
+    transition: right 0.5s ease;
+    position: fixed;
+    z-index: 1;
+    right: -100%;
+    color: red;
+    width: 100%;
+    max-width: 400px;
+    height: 40px;
+    border-radius: 8px;
+    margin: 0 auto;
+    text-align: center;
+}
+.errorPopup.show {
+    right: 12px !important;
 }
